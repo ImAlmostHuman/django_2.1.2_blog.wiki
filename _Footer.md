@@ -1,0 +1,1 @@
+for issues refer to https://appdividend.com/2018/03/28/how-to-install-django-in-mac/
